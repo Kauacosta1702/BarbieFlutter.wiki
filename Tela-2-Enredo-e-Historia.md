@@ -1,5 +1,5 @@
 # Finalidade
-Detalhar os cenários (Floresta e Castelo) e explicar as regras do temporizador da maldição.
+Apresentar o contexto narrativo do jogo (A Lenda de Odette, A Maldição e a Adaptação para o App).
 
 ## Elementos Visuais, Widgets e Métodos Associados
 
