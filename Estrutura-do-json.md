@@ -1,93 +1,99 @@
-{
-  "status_game": {
+{ 
 
-    "talisman_collected": 2,
+"status_game": {
 
-    "talisman_total": 2,
+"talisman_collected": 2,
 
-    "timer": "03:00 min"
+"talisman_total": 2,
 
-  },
-  "tela_0_inicio": {
+"timer": "03:00 min"
+},
 
-    "categorias": [
+"tela_0_inicio": {
 
-      { "titulo": "Enredo",
+"categorias": [
+
+{ "titulo": "Enredo",
  
 "imagem": "images/enredo.png"
  
 },
-      { "titulo":
+
+{ "titulo":
 
 "Curiosidades","imagem":
 
 "images/curiosidades.png" },
 
-      { "titulo": "Dados técnicos",
+{ "titulo": "Dados técnicos",
  
 "imagem": "images/dados.png" 
 },
     ],
-    "fases": [
 
-      { "nome": "Floresta",
+"fases": [
+
+{ "nome": "Floresta",
 
 "imagem": "images/floresta.png" },
 
-      { "nome": "Castelo", "imagem":
+{ "nome": "Castelo", "imagem":
 
 "images/castelo.png" }
     ]
   },
-  "tela_1_dados_tecnicos": [
 
-    { "titulo": "Plataforma Target",
+"tela_1_dados_tecnicos": [
+
+{ "titulo": "Plataforma Target",
 
 "Descrição": " "
 
 },
-    { "titulo": "Engine e
+
+{ "titulo": "Engine e
 Linguagem", " " 
 },
-    { "titulo": "Mecânicas Principais", " "
+
+{ "titulo": "Mecânicas Principais", " "
 },
 
-    { "titulo": "Interface e Recursos", " " 
-},
-  ],
-
-  "tela_2_enredo_historia": [
-
-    { "titulo": "A Lenda de Odette", "Descrição": " "
-},
-
-    { "titulo": " "
-},
-
-    { "titulo": "Adaptação para o App", "Descrição": " " 
+{ "titulo": "Interface e Recursos", " " 
 },
   ],
 
-  "tela_3_fases_temporizador": [
+"tela_2_enredo_historia": [
 
-    { "titulo": "Fase 1: Floresta Encantada", " Descrição": " "
+{ "titulo": "A Lenda de Odette", "Descrição": " "
 },
 
-    { "titulo": "Fase 2: Castelo de Rothbart", "Descrito": " " 
+{ "titulo": " "
 },
 
-    { "titulo": "Mecânica do Temporizador", "Descrição": " " 
+{ "titulo": "Adaptação para o App", "Descrição": " " 
 },
   ],
 
-  "tela_4_curiosidades_fatos": [
+"tela_3_fases_temporizador": [
 
-    "Trilha Sonora: ",
+{ "titulo": "Fase 1: Floresta Encantada", " Descrição": " "
+},
 
-    "Motion Capture: ",
+{ "titulo": "Fase 2: Castelo de Rothbart", "Descrito": " " 
+},
 
-    "Elenco de Vozes: ",
+{ "titulo": "Mecânica do Temporizador", "Descrição": " " 
+},
+  ],
 
-    "Tecnologia Flutter: "
+"tela_4_curiosidades_fatos": [
+
+"Trilha Sonora: ",
+
+"Motion Capture: ",
+
+"Elenco de Vozes: ",
+
+"Tecnologia Flutter: "
   ]
 }
