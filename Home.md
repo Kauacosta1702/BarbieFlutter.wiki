@@ -13,5 +13,3 @@ Barra de Navegação Inferior (Bottom Navigation)
 **Finalidade:** Navegar entre as telas do protótipo.
 
 **Widgets:** BottomNavigationBar (ou Container customizado com Row), InkWell, Image.asset, Text.
-
-**Classe/Atributo/Método:** NavItem.label, NavItem.iconPath, Navigator.pushNamed().
