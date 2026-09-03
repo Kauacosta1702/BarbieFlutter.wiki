@@ -8,6 +8,8 @@ Apresentar o menu principal do aplicativo com categorias de conteúdo e atalhos 
 
 **Título do Cabeçalho**
 
+**Banner "CATEGORIAS"**
+
 **Grid/Lista de Categorias**
 
 **Cards de Categoria (Enredo, Curiosidades, Dados)**
