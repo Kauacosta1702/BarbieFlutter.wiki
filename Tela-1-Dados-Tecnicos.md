@@ -19,8 +19,6 @@ Exibir as especificações técnicas da arquitetura do projeto (Engine, Platafor
 ## Widget Flutter
 **Text**
 
-**Container / Text**
-
 **ListView.builder**
 
 **Container (com BoxDecoration), Text**
