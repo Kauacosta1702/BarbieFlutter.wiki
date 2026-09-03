@@ -25,7 +25,6 @@ Detalhar os cenários (Floresta e Castelo) e explicar as regras do temporizador 
 
 
 ## Classe / Atributo / Método
-**TechData.sectionTitle**
 
 **FasesData.sectionTitle**
 
