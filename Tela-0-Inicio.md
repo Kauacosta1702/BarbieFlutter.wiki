@@ -1,6 +1,7 @@
 # Finalidade
 Apresentar o menu principal do aplicativo com categorias de conteúdo e atalhos visuais para as fases.
 
+
 ## Elementos Visuais, Widgets e Métodos Associados
 
 ## Elemento Visual
