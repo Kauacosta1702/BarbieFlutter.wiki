@@ -25,7 +25,6 @@ Apresentar o contexto narrativo do jogo (A Lenda de Odette, A Maldição e a Ada
 
 
 ## Classe / Atributo / Método
-**TechData.sectionTitle**
 
 **EnredoData.sectionTitle**
 
